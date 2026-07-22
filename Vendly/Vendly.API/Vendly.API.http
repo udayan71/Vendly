@@ -1,0 +1,6 @@
+@Vendly.API_HostAddress = http://localhost:5007
+
+GET {{Vendly.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
