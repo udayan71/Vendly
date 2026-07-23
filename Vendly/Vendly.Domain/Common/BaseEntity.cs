@@ -13,4 +13,5 @@ public abstract class BaseEntity
     public string? ModifiedBy { get; protected set; }
 
     public bool IsDeleted { get; protected set; }
+    public byte[] RowVersion { get; protected set; } = Array.Empty<byte>();
 }
