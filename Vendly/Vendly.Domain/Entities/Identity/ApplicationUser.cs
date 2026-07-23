@@ -54,6 +54,14 @@ public sealed class ApplicationUser : IdentityUser<Guid>, IAuditable, ISoftDelet
 
     public ICollection<RefreshToken> RefreshTokens { get; private set; } = new List<RefreshToken>();
 
+    public ICollection<ApplicationUserRole> UserRoles { get; private set; } = new List<ApplicationUserRole>();
+
+    public ICollection<ApplicationUserClaim> Claims { get; private set; } = new List<ApplicationUserClaim>();
+
+    public ICollection<ApplicationUserLogin> Logins { get; private set; } = new List<ApplicationUserLogin>();
+
+    public ICollection<ApplicationUserToken> Tokens { get; private set; } = new List<ApplicationUserToken>();
+
     #endregion
 
     private ApplicationUser()
