@@ -24,6 +24,10 @@ public sealed class ApplicationRole : IdentityRole<Guid>, IAuditable, ISoftDelet
 
     #endregion
 
+    public ICollection<ApplicationUserRole> UserRoles { get; private set; } = new List<ApplicationUserRole>();
+
+    public ICollection<ApplicationRoleClaim> RoleClaims { get; private set; } = new List<ApplicationRoleClaim>();
+
     private ApplicationRole()
     {
     }
